@@ -1,0 +1,23 @@
+{
+  "name": "api-observability-phase1",
+  "version": "1.0.0",
+  "description": "Phase 1 – API Observability: data capture and transport pipeline",
+  "private": true,
+  "scripts": {
+    "dev:backend": "ts-node backend/src/server.ts",
+    "dev:demo": "ts-node demo-api/src/server.ts",
+    "build": "tsc",
+    "start:backend": "node dist/backend/src/server.js",
+    "start:demo": "node dist/demo-api/src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
